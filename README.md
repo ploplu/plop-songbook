@@ -1,1 +1,1 @@
-Songbook Plugin
+== Songbook Plugin for Wordpress ==
