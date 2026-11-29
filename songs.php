@@ -1,11 +1,11 @@
 <?php
 /*
 Plugin Name: Plop Songbook
-Plugin URI: https://diekirch.lgs.lu
+Plugin URI: https://github.com/ploplu/plop-songbook
 Description: None
 Author: Pol Wagner
 Version: 2022.06.20.04
-Author URI: https://diekirch.lgs.lu
+Author URI: https://github.com/ploplu/plop-songbook
 */
 $dir = plugin_dir_url(__FILE__);
 $dir2 = plugin_dir_path(__FILE__);
